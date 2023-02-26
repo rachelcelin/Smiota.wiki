@@ -11,7 +11,7 @@ The organization asset team drops-off the asset in lockers and the associates ca
 <li>Associate has to either <b>scan his badge</b> or Enter his <b>Authentication Code</b>. Next <b>Click</b> on Green Button</li>
 <li>On successful approval <b>select recipient</b> page occurs. Enter the recipient name</li>
 <li><b>Confirm recipient</b> page occurs. Provides confirmation of recipient name and email address</li>
-<li><b>Chose locker size</b>. Based on the asset size can vary</li>
+<li><b>Chose locker size</b>. Based on the asset input of size can vary</li>
 <li><b>Deposit</b> items in locker. The new recruit would receive a confirmatory email and a pick up code. </li>
 </ul>
  
