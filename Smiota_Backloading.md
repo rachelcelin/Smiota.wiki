@@ -21,7 +21,8 @@ The organization asset team drops-off the asset in lockers and the associates ca
 
 <ul>
 <li>Open the <b>smiota app</b>. The welcome screen is displayed. <b>Click</b> on <b>Pick Up</b></li>
-<li>The associate can pick-up either through <b>scanning</b> his badge or providing the required <pickup code> 
+<li>Next the associate either <b>scans</b> his badge or scans <b>locker QR code</b>. The inputs are processed. Press <b>Enter</b></li>
+<li><b>Pick up items</b> and close the door</li>
 </ul>
 
 
