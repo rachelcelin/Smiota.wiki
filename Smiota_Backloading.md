@@ -1,7 +1,7 @@
 # Getting Started
 ## Backloading
 ### Overview
-You are a new recruit in an organization. You are required to collect your allocated laptop. The organization has implemented Smiota - a smart locker system. The system provides a hassle free delivery, feasible and secure retrieval. The asset team keeps track of assets via a web portal.  
+An organization has to allocate  laptop to its employees. The organization has automated their locker system using Smiota.  The organization has made a communication regarding this and the employees have installed the application on their mobiles. 
 The organization asset team drops-off the asset in lockers and the associates can collect them based on their allocation. 
 
 ### Drop-Off
@@ -12,14 +12,14 @@ The organization asset team drops-off the asset in lockers and the associates ca
 <li>On successful approval <b>select recipient</b> page occurs. Enter the recipient's name</li>
 <li><b>Confirm recipient</b> page occurs. Provide confirmation of recipient's name and email address</li>
 <li><b>Chose locker size</b>. Based on the asset input of size can vary</li>
-<li><b>Deposit</b> items in locker. The new recruit would receive a confirmatory email and a pick up code. </li>
+<li><b>Deposit</b> items in locker. The employee would receive a confirmatory email and a pick-up code. </li>
 </ul>
  
 ### Pick-Up
 
 <ul>
 <li>Open the <b>smiota app</b>. The welcome screen is displayed. <b>Click</b> on <b>Pick Up</b></li>
-<li>Next the associate either <b>scans</b> his badge or scans <b>locker QR code</b>. The input is processed. Press <b>Enter</b></li>
+<li>Next the employee either <b>scans</b> his badge or scans <b>locker QR code</b>. The input is processed. Press <b>Enter</b></li>
 <li><b>Pick up items</b> and close the door</li>
 </ul>
 
