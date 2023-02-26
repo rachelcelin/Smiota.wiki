@@ -8,7 +8,7 @@ The organization asset team drops-off the asset in lockers and the associates ca
 
 <ul>
 <li>Open the <b>smiota app</b>. The welcome screen is displayed. <b>Click</b> on <b>Associate</b></li>
-[[https://github.com/rachelcelin/Smiota/blob/main/Tap_Associate.png]alt=Tap_Associate]
+[[https://github.com/rachelcelin/Smiota/blob/main/Tap_Associate.png|alt=Tap_Associate]]
 <li>Associate must either <b>scan his badge</b> or Enter his <b>Authentication Code</b>. Next <b>Click</b> on <b>Enter</b></li>
 <li>On successful approval <b>select recipient</b> page occurs. Enter the recipient's name</li>
 <li><b>Confirmation</b> page occurs. Click on confirm</li>
