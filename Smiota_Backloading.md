@@ -25,7 +25,9 @@ The organization asset team drops-off the asset in lockers and the associates ca
 
 <ul>
 <li>Open the <b>smiota app</b>. The welcome screen is displayed. <b>Click</b> on <b>Pick Up</b></li>
+[[https://github.com/rachelcelin/Smiota/blob/main/Tap_Pick_Up.png|alt=Tap_Pick_Up]]
 <li>Next the employee either <b>scans</b> his badge or scans <b>locker QR code</b>. Press <b>Enter</b> when you find the inputs on screen</li>
+[[https://github.com/rachelcelin/Smiota/blob/main/Ip_PickupCode.png|alt=Ip_PickupCode]]
 <li>The employee can now <b>pick the items</b> and <b>close</b> the door</li>
 </ul>
 
