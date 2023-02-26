@@ -1,9 +1,4 @@
 # Getting Started - Backloading
 ## Overview
-Smiota a smart locker based facility. Our goal is to provide a seamless, secure and simple pick and drop facilities for packages. Our APIs can be integrated with
-<ul>
-<li>Universities</li>
-<li>Enterprise</li>
-<li>E-Commerce(pick up and drop)</li>
-</ul>
+Smiota - smart locker system. Provides a hassle free delivery and retrieval. No more waiting on longer queues and standing for hours. Furnishes a simple and secure, pick up and drop packaging experience. 
 
