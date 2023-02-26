@@ -18,7 +18,6 @@ The organization asset team drops-off the asset in lockers and the associates ca
 <li><b>Chose locker size</b>. Based on the asset input of size can vary</li>
 [[https://github.com/rachelcelin/Smiota/blob/main/Chose_Locker.png|alt=Chose_Locker]]
 <li><b>Deposit</b> items in locker. The employee would receive a confirmatory email and a pick-up code. </li>
-[[https://github.com/rachelcelin/Smiota/blob/main/Deposit_Items.png|alt=Deposit_Items]]
 </ul>
  
 ### Pick-Up
