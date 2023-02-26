@@ -8,9 +8,7 @@ The organization asset team drops-off the asset in lockers and the associates ca
 
 <ul>
 <li>Open the <b>smiota app</b>. The welcome screen is displayed. <b>Click</b> on <b>Associate</b></li>
-<li>Associate has to either <b>scan his badge</b> or Enter his <b>Authentication Code</b>. Next <b>Click on Green Button</b></li>
-<li>The locker opens. <b>Pick up</b> items and close the door
-
+<li>Associate has to either <b>scan his badge</b> or Enter his <b>Authentication Code</b>. Next <b>Click</b> on Green Button</li>
 <li>On successful approval <b>select recipient</b> page occurs. Enter the recipient name</li>
 <li><b>Confirm recipient</b> page occurs. Provides confirmation of recipient name and email address</li>
 <li><b>Chose locker size</b>. Based on the asset size can vary</li>
