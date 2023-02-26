@@ -10,15 +10,15 @@ The organization asset team drops-off the asset in lockers and the associates ca
 <li>Open the <b>smiota app</b>. The welcome screen is displayed. <b>Click</b> on <b>Associate</b></li>
 [[https://github.com/rachelcelin/Smiota/blob/main/Tap_Associate.png|alt=Tap_Associate]]
 <li>Associate must either <b>scan his badge</b> or Enter his <b>Authentication Code</b>. Next <b>Click</b> on <b>Enter</b></li>
-[[https://github.com/rachelcelin/Smiota/blob/main/Scan_Enter_DO.png.png|alt=Scan_Enter_DO.png]]
+[[https://github.com/rachelcelin/Smiota/blob/main/Scan_Enter_DO.png|alt=Scan_Enter_DO]]
 <li>On successful approval <b>select recipient</b> page occurs. Enter the recipient's name</li>
-[[https://github.com/rachelcelin/Smiota/blob/main/Search_name.png.png|alt=Search_name.png]]
+[[https://github.com/rachelcelin/Smiota/blob/main/Search_name.png|alt=Search_name]]
 <li><b>Confirmation</b> page occurs. Click on confirm</li>
-[[https://github.com/rachelcelin/Smiota/blob/main/Confirm_Name.png.png|alt=Confirm_Name.png]]
+[[https://github.com/rachelcelin/Smiota/blob/main/Confirm_Name.png|alt=Confirm_Name]]
 <li><b>Chose locker size</b>. Based on the asset input of size can vary</li>
-[[https://github.com/rachelcelin/Smiota/blob/main/Chose_Locker.png.png|alt=Chose_Locker.png]]
+[[https://github.com/rachelcelin/Smiota/blob/main/Chose_Locker.png|alt=Chose_Locker]]
 <li><b>Deposit</b> items in locker. The employee would receive a confirmatory email and a pick-up code. </li>
-[[https://github.com/rachelcelin/Smiota/blob/main/Deposit_Items.png.png|alt=Deposit_Items.png]]
+[[https://github.com/rachelcelin/Smiota/blob/main/Deposit_Items.png|alt=Deposit_Items]]
 </ul>
  
 ### Pick-Up
