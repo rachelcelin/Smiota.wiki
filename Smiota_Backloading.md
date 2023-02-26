@@ -1,8 +1,8 @@
 # Getting Started
 ## Backloading
 ### Overview
-You are a new recruit in an organization. You are required to collect your allocated laptop. The organization has implemented Smiota - a smart locker system. The system provides hassle free delivery, feasible retrieval, simple and secure approach since, pick up code has to be provided at receiver end.  The asset team can keep track via a web portal.  
-The organization asset team drops-off the asset in lockers and the asset allocated associates can collect them 
+You are a new recruit in an organization. You are required to collect your allocated laptop. The organization has implemented Smiota - a smart locker system. The system provides a hassle free delivery, feasible and secure retrieval. The asset team keeps track of assets via a web portal.  
+The organization asset team drops-off the asset in lockers and the associates can collect them based on their allocation. 
 
 ### Drop-Off
 
